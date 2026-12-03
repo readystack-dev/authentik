@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:d7139aa54b1a0860b8767db21a4e3e047ba83a28ca268e30770b900f6f76465f
-config_digest=sha256:11d237dd3593cbd57e8850cca499a4ed669b773421a5cadbd8c8e27bace27ee2
-tag=readystack/authentik:2026.8.7-CE-ubuntu24.04-r1
+image_manifest_digest=sha256:9045c389044c5cff881005856947d36363e00060c6b0d8c4b905fa2233235c4e
+config_digest=sha256:9482224474e8b5a0558cfcdcfec5cec2197d455d46d1b0e9fd0f21a2f7cd52bc
+tag=readystack/authentik:2026.8.7-CE-ubuntu24.04-r2
 probe_port=9000
 probe_path=/-/health/ready/
 probe_timeout=600
