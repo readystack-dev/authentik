@@ -1,4 +1,4 @@
-# Provenance — authentik (`2026.8.7-CE-ubuntu24.04-r2`)
+# Provenance — authentik (`2026.8.7-CE-ubuntu24.04-r3`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,18 +13,18 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-python`; base image `ubuntu:24.04`
 - Compiled with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1796190586` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1796335270` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/authentik:2026.8.7-CE-ubuntu24.04-r2` — index digest `sha256:c9b147f405aa0081a1e5567a7e80870f08b10febf9b31fa92492759c8abd56d8` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:9045c389044c5cff881005856947d36363e00060c6b0d8c4b905fa2233235c4e` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/authentik:2026.8.7-CE-ubuntu24.04-r3` — index digest `sha256:1c980633535eb57a3485eeedccdc617545e1085fd92e8b0985b56e17de0dc3cb` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:a1fcd63ce72886969a9be98ea045a4fbcdece79bd550e4760379f4c37ae68ce5` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/authentik:2026.8.7-CE-ubuntu24.04-r2`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/authentik:2026.8.7-CE-ubuntu24.04-r3`
 
 ## Pinned inputs, and why
 
@@ -32,5 +32,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-authentik-2026.8.7-CE-ubuntu24.04-r2.trail.json`, published beside this archive and signed with the release key (`ReadyStack-authentik-2026.8.7-CE-ubuntu24.04-r2.trail.json.sigstore`), and readable at https://readystack.dev/products/authentik/trail/2026.8.7-CE-ubuntu24.04-r2.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-authentik-2026.8.7-CE-ubuntu24.04-r3.trail.json`, published beside this archive and signed with the release key (`ReadyStack-authentik-2026.8.7-CE-ubuntu24.04-r3.trail.json.sigstore`), and readable at https://readystack.dev/products/authentik/trail/2026.8.7-CE-ubuntu24.04-r3.
 

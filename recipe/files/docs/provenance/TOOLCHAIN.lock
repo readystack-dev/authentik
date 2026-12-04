@@ -1,6 +1,6 @@
 {
   "build_method": "source-rebuild-python",
-  "chain_id": 1379,
+  "chain_id": 1463,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -37,9 +37,9 @@
     "python_version": "3.14",
     "ref": "version/2026.8.7",
     "repo": "https://github.com/goauthentik/authentik",
-    "source_date_epoch": 1796190586,
+    "source_date_epoch": 1796335270,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 2026.8.7-CE-ubuntu24.04-r2 was cut (2026-12-02T05:49:46Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 37f6d5ecba4c, dated 2026-11-25T16:54:40Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release 2026.8.7-CE-ubuntu24.04-r3 was cut (2026-12-03T22:01:10Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 37f6d5ecba4c, dated 2026-11-25T16:54:40Z (source.commit_epoch)."
   },
   "version": "2026.8.7"
 }

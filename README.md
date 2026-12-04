@@ -6,13 +6,13 @@
 
 # authentik: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/authentik:2026.8.7-CE-ubuntu24.04-r2`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/authentik:2026.8.7-CE-ubuntu24.04-r3`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [2026.8.7-CE-ubuntu24.04-r2](https://github.com/readystack-dev/authentik/releases/tag/2026.8.7-CE-ubuntu24.04-r2)
-- Image: [`docker.io/readystack/authentik:2026.8.7-CE-ubuntu24.04-r2`](https://hub.docker.com/r/readystack/authentik/tags), manifest digest `sha256:9045c389044c5cff881005856947d36363e00060c6b0d8c4b905fa2233235c4e`
+- Release: [2026.8.7-CE-ubuntu24.04-r3](https://github.com/readystack-dev/authentik/releases/tag/2026.8.7-CE-ubuntu24.04-r3)
+- Image: [`docker.io/readystack/authentik:2026.8.7-CE-ubuntu24.04-r3`](https://hub.docker.com/r/readystack/authentik/tags), manifest digest `sha256:a1fcd63ce72886969a9be98ea045a4fbcdece79bd550e4760379f4c37ae68ce5`
 - Product page: https://readystack.dev/products/authentik
 - Source and build recipe: https://readystack.dev/products/authentik/recipe
-- Build trail: https://readystack.dev/products/authentik/trail/2026.8.7-CE-ubuntu24.04-r2
+- Build trail: https://readystack.dev/products/authentik/trail/2026.8.7-CE-ubuntu24.04-r3
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=authentik
 
 ## The image
@@ -31,12 +31,12 @@ From the upstream project's own description: https://github.com/goauthentik/auth
 
 ## This release
 
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-03 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-04 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
   - Docker Scout counts 114 packages with copyleft licences (GPL, LGPL, MPL), 108 of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
 - Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
 - Runs as a non-root user (`1000`).
 - Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-02; the rebuilt image digest is the published one.
+- Rebuilt from this kit with network egress blocked on 2026-12-04; the rebuilt image digest is the published one.
 - Base: Ubuntu 24.04.
 
 The current grade, measured again every day, is on https://readystack.dev/products/authentik.
@@ -45,7 +45,7 @@ authentik is distributed under its upstream licence (MIT); the kit contains upst
 
 ## Download
 
-From the [2026.8.7-CE-ubuntu24.04-r2 release](https://github.com/readystack-dev/authentik/releases/tag/2026.8.7-CE-ubuntu24.04-r2): `ReadyStack-authentik-2026.8.7-CE-ubuntu24.04-r2.tar.gz` (644.9 MB), SHA-256 `926c6e75ae315676bd5c4678951d653e437c535e8ccdf2269999ff80a3338618`.
+From the [2026.8.7-CE-ubuntu24.04-r3 release](https://github.com/readystack-dev/authentik/releases/tag/2026.8.7-CE-ubuntu24.04-r3): `ReadyStack-authentik-2026.8.7-CE-ubuntu24.04-r3.tar.gz` (644.9 MB), SHA-256 `7327147ee75924f83e935691111dadf0c0b5b08c207a16a31188fbce691856a3`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +57,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-authentik-2026.8.7-CE-ubuntu24.04-r2.rebuild.json.sigstore ReadyStack-authentik-2026.8.7-CE-ubuntu24.04-r2.rebuild.json
+  --bundle ReadyStack-authentik-2026.8.7-CE-ubuntu24.04-r3.rebuild.json.sigstore ReadyStack-authentik-2026.8.7-CE-ubuntu24.04-r3.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-authentik-2026.8.7-CE-ubuntu24.04-r2.tar.gz
-cd 2026.8.7-CE-ubuntu24.04-r2
+tar -xpzf ReadyStack-authentik-2026.8.7-CE-ubuntu24.04-r3.tar.gz
+cd 2026.8.7-CE-ubuntu24.04-r3
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-authentik-2026.8.7-CE-ubuntu24.04-r2.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-authentik-2026.8.7-CE-ubuntu24.04-r3.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 
