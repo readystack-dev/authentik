@@ -16,16 +16,16 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796335270,
-    "tree_hash": "sha256:e2d82c709977d653369b1b7ead9a027dbd1b2ce36da4896fe67a5bf6749c5fd1"
+    "source_date_epoch": 1796786751,
+    "tree_hash": "sha256:c8f6887804ecd31d8ce8a43ed4537309fc11e275c780a6fec5ce45cbeecb6d70"
   },
   "probe": {
     "skip": "this image needs db (not part of this archive); boot it with your own services as the admin handbook describes"
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:7204a5cf56614fbb417d49b57bf3f4a184a5ee2544876a472c1dcdf0d8b98ac1",
-    "image_manifest_digest": "sha256:a1fcd63ce72886969a9be98ea045a4fbcdece79bd550e4760379f4c37ae68ce5",
-    "name": "docker.io/readystack/authentik:2026.8.7-CE-ubuntu24.04-r3"
+    "config_digest": "sha256:a05fc3a9d4c812dfae9be1d92ae631d4baf9982da173cf93561bd6a91efaf250",
+    "image_manifest_digest": "sha256:da2554f3dd66e36d34d0398f85faf608a195736f600aeb6ace6fea22179bd7aa",
+    "name": "docker.io/readystack/authentik:2026.8.7-CE-ubuntu24.04-r4"
   }
 }
