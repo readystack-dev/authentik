@@ -2,15 +2,17 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fauthentik-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/authentik) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/authentik)](https://hub.docker.com/r/readystack/authentik)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fauthentik-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/authentik) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/authentik)](https://hub.docker.com/r/readystack/authentik) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/authentik) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
 
 # authentik: ReadyStack build kit
 
 The offline build kit for the Docker image `readystack/authentik:2026.8.7-CE-ubuntu24.04-r4`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
 - Release: [2026.8.7-CE-ubuntu24.04-r4](https://github.com/readystack-dev/authentik/releases/tag/2026.8.7-CE-ubuntu24.04-r4)
-- Image: [`docker.io/readystack/authentik:2026.8.7-CE-ubuntu24.04-r4`](https://hub.docker.com/r/readystack/authentik/tags), manifest digest `sha256:17754911affab9a3854966f4cd936445550e4069297bfca8d943b8f279dcd233`
+- Image: [`docker.io/readystack/authentik:2026.8.7-CE-ubuntu24.04-r4`](https://hub.docker.com/r/readystack/authentik/tags), manifest digest `sha256:da2554f3dd66e36d34d0398f85faf608a195736f600aeb6ace6fea22179bd7aa`
 - Product page: https://readystack.dev/products/authentik
+- Source and build recipe: https://readystack.dev/products/authentik/recipe
+- Build trail: https://readystack.dev/products/authentik/trail/2026.8.7-CE-ubuntu24.04-r4
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=authentik
 
 ## The image
@@ -26,6 +28,18 @@ authentik is an identity provider: people sign in once and reach every connected
 A typical use: A small company runs a wiki, a Git server and a monitoring dashboard, each with its own logins. With authentik in front of them, staff sign in once, administrators manage accounts in one place, and deactivating a departing employee's account in authentik stops them signing in to any connected app.
 
 From the upstream project's own description: https://github.com/goauthentik/authentik, https://docs.goauthentik.io/.
+
+## This release
+
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-09 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+  - Docker Scout counts 114 packages with copyleft licences (GPL, LGPL, MPL), 108 of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
+- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
+- Runs as a non-root user (`1000`).
+- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
+- Rebuilt from this kit with network egress blocked on 2026-12-09; the rebuilt image digest is the published one.
+- Base: Ubuntu 24.04.
+
+The current grade, measured again every day, is on https://readystack.dev/products/authentik.
 
 authentik is distributed under its upstream licence (MIT); the kit contains upstream's source under that licence, and each vendored component under its own.
 
